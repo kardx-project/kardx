@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # 배포 라이브러리가 지원하는 Kotlin 하한. 메타데이터(languageVersion·apiVersion)와 POM 의 kotlin-stdlib 버전이 된다
 kotlin-baseline = "2.2.21"
 spring-restdocs = "3.0.6"
