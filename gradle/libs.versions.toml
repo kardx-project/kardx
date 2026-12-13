@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # 배포 라이브러리가 지원하는 Kotlin 하한. 메타데이터(languageVersion·apiVersion)와 POM 의 kotlin-stdlib 버전이 된다
 kotlin-baseline = "2.2.21"
 spring-restdocs = "3.0.6"
@@ -21,7 +21,7 @@ kotest5-extensions-spring = "1.3.0"
 springdoc-v3 = "2.8.17"
 springdoc-v4 = "3.2.0"
 asciidoctor = "4.0.5"
-dokka = "2.3.0"
+dokka = "2.3.1"
 ktlint-gradle = "14.2.0"
 ktlint-engine = "1.8.0"
 detekt = "1.23.8"
